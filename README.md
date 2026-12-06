@@ -1,6 +1,6 @@
 # Session Handoff Kit — free edition
 
-**Your agent forgot everything. Again.** New session, compacted context, a teammate's machine: you spend the first 20 minutes re-explaining the project. This kit fixes that with three plain files and one habit.
+**Your agent forgot everything. Again.** New session, compacted context, a teammate's machine: you spend the start of every session re-explaining the project. This kit fixes that with three plain files and one habit.
 
 ## What's inside
 
