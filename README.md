@@ -2,6 +2,16 @@
 
 **Your agent forgot everything. Again.** New session, compacted context, a teammate's machine: you spend the start of every session re-explaining the project. This kit fixes that with three plain files and one habit.
 
+## For teams
+
+If your whole team keeps re-explaining the same repo to its agents, the **Team license (US$99)** covers up to 10 people in the same company:
+
+- the full Bundle: Session Handoff Kit, Token Diet, and Promise Ledger + Send Guard;
+- permission to keep the kits in your company repositories, used by everyone on the team (contractors on those repos included);
+- 12 months of updates and a 14-day refund if it doesn't work for your setup.
+
+**[Buy the team license · US$99](https://buy.polar.sh/polar_cl_goQ0NvOmacbQe52Sju7YMODnqzpoFTEym5R3m0Wxcm5?utm_source=github&utm_campaign=team)** (more than 10 people: one license per 10.)
+
 ## What's inside
 
 | File | What it does |
